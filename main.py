@@ -151,6 +151,8 @@ def main():
             except Exception as e:
                 print(f"\n{RED}Error: {str(e)}{RESET}")
                 import traceback
+import utils.transport
+import utils.session
                 traceback.print_exc()
                 input(f"\n{YELLOW}Press Enter to return to the main menu...{RESET}")
         
